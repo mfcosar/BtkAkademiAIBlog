@@ -1,0 +1,12 @@
+﻿namespace BtkAkademiAIBlog.WebApi.Dtos.ArticleDtos
+{
+    public class FormArticleDto
+    {
+        public string Title { get; set; }
+        public string CoverImageURL { get; set; }
+        public string MainImageURL { get; set; }
+        public string Content { get; set; }
+        public DateTime FormationDate { get; set; }
+        public int CategoryId { get; set; }
+    }
+}

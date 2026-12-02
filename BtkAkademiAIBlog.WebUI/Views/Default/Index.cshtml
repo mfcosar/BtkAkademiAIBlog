@@ -1,0 +1,91 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="zxx">
+  @await Component.InvokeAsync("_LayoutHeadComponentPartial")
+    <body> 
+        <!--================= Back offcanvas Start Here =================-->
+    @await Component.InvokeAsync("_LayoutRightSideBarComponentPartial")
+
+        <!--================= Back offcanvas End Here =================-->
+        
+        <!--================= Preloader Section Start Here =================-->        
+        
+        <!--================= Preloader Section End Here =================-->
+
+        <!--================= Header Section Start Here =================-->
+        <header id="back-header" class="back-header">
+            <!--================= Topbar Section Start Here =================-->
+        @await Component.InvokeAsync("_LayoutHeaderComponentPartial")
+            <!--================= Topbar Section End Here =================-->
+        @await Component.InvokeAsync("_LayoutNavbarComponentPartial")
+        
+        </header>
+        <!--================= Header Section End Here =================-->
+
+        <!--================= Back Wrapper Start Here =================-->
+        <div class="back-wrapper">
+            <!--================= Back Hero Start Here =================-->
+            <div class="back-hero-area md-mt-40">
+                <div class="container">
+                    <div class="row">
+                        @await Component.InvokeAsync("_DefaultSliderComponentPartial")
+
+                        @await Component.InvokeAsync("_DefaultFeatureComponentPartial")
+                        
+                    </div>
+                @await Component.InvokeAsync("_DefaultGetCategoriesWithLastArticleComponentPartial")
+                
+                     
+                </div>
+            </div>
+            <!--================= Back Hero End Here =================-->
+
+            <!--================= Back Trending Stories Start Here =================-->
+        @await Component.InvokeAsync("_DefaultTrendingStoriesArticlesComponentPartial")
+       
+            
+            <!--================= Back Trending Stories End Here =================-->
+
+            <!--================= Back Latest Posts Start Here =================-->
+        @await Component.InvokeAsync("_DefaultLatestPostsComponentPartial")
+        
+            
+            <!--================= Back Latest Posts End Here =================-->
+
+            <!--================= Back Whats Posts Start Here =================-->
+        @await Component.InvokeAsync("_SubFeatureComponentPartial")
+           
+            <!--================= Back Whats Posts End Here =================-->
+
+            <!--================= Back Trading Video Start Here =================-->
+            @await Component.InvokeAsync("_DefaultTradingVideoComponentPartial")
+           
+
+  
+            <!--================= Back Trading Video End Here =================-->
+
+            <!--================= Back Feature Posts Start Here =================-->
+        @await Component.InvokeAsync("_SecondFeaturePostComponentPartial")
+        
+            
+            <!--================= Back Feature Posts End Here =================-->
+
+            <!--================= Back Footer Top Area Start Here =================-->
+        @await Component.InvokeAsync("_DefaultSubSliderComponentPartial")
+        
+            
+            <!--================= Back Footer Top Area End Here =================-->
+        </div>        
+        <!--================= Back Wrapper End Here =================-->
+
+        <!--================= Footer Section Start Here =================-->
+    @await Component.InvokeAsync("_LayoutFooterComponentPartial")
+
+        <!--================= Scroll to Top End =================-->
+    @await Component.InvokeAsync("_LayoutScriptsComponentPartial")
+    </body>
+</html>

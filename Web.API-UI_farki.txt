@@ -1,0 +1,11 @@
+Web.API			Web.UI
+API Controller		MVC Controller
+JSON döndürür		Razor View döndürür
+Veritabanı işlemleri	Kullanıcı arayüzü
+Backend			Frontend
+
+Peki hangisi daha doğru?
+İkisi de doğru. Tercih, projenin büyüklüğüne ve mimarisine bağlıdır.
+- Küçük ve orta ölçekli projelerde: Tek proje içerisinde MVC + API kullanmak gayet mantıklıdır.
+- Daha büyük projelerde: API ve UI katmanlarını ayırmak bakım, geliştirme ve ölçeklendirme açısından avantaj sağlayabilir.
+Önemli bir ayrıntı: Bir API projesine Razor View eklediğinde proje artık yalnızca bir Web API projesi olmaktan çıkar; hem MVC hem de API özellikleri taşıyan bir ASP.NET Core uygulaması olur.

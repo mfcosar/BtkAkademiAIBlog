@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BtkAkademiAIBlog.WebApi", "BtkAkademiAIBlog.WebApi\BtkAkademiAIBlog.WebApi.csproj", "{43B80E39-C662-4804-801A-B79A533B8791}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BtkAkademiAIBlog.WebUI", "BtkAkademiAIBlog.WebUI\BtkAkademiAIBlog.WebUI.csproj", "{0A61F59B-89E7-484E-B711-1152CA9F2606}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{43B80E39-C662-4804-801A-B79A533B8791}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43B80E39-C662-4804-801A-B79A533B8791}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43B80E39-C662-4804-801A-B79A533B8791}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43B80E39-C662-4804-801A-B79A533B8791}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0A61F59B-89E7-484E-B711-1152CA9F2606}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A61F59B-89E7-484E-B711-1152CA9F2606}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A61F59B-89E7-484E-B711-1152CA9F2606}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A61F59B-89E7-484E-B711-1152CA9F2606}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F3B2C340-5618-4FCC-9A5C-02D4B5AF7E00}
+	EndGlobalSection
+EndGlobal
