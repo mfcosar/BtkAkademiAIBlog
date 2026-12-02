@@ -12,17 +12,6 @@
 ###############################################################################
 #*.cs     diff=csharp
 
-# Exclude standalone HTML files from language statistics
-*.html linguist-detectable=false
-*.cshtml linguist-detectable=false
-
-# Exclude generated build output
-**/bin/** linguist-generated=true
-**/obj/** linguist-generated=true
-
-# Exclude published output if committed
-**/publish/** linguist-generated=true
-
 ###############################################################################
 # Set the merge driver for project and solution files
 #
@@ -73,4 +62,38 @@
 #*.rtf   diff=astextplain
 #*.RTF   diff=astextplain
 
+# ==========================================
+# BtkAkademiAIBlog - GitHub Language Settings
+# ==========================================
 
+# C# source files
+*.cs linguist-language=C#
+
+# Exclude HTML and Razor views from language statistics
+*.html linguist-detectable=false
+*.cshtml linguist-detectable=false
+
+# Exclude generated build directories
+**/bin/** linguist-generated=true
+**/obj/** linguist-generated=true
+
+# Exclude publishing output
+**/publish/** linguist-generated=true
+**/Published/** linguist-generated=true
+
+# Exclude common generated files
+*.g.cs linguist-generated=true
+*.designer.cs linguist-generated=true
+
+# Exclude minified third-party assets
+*.min.js linguist-vendored=true
+*.min.css linguist-vendored=true
+
+# Exclude third-party libraries
+wwwroot/lib/** linguist-vendored=true
+
+# Normalize line endings
+*.cs text eol=crlf
+*.cshtml text eol=crlf
+*.sln text eol=crlf
+*.csproj text eol=crlf
