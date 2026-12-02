@@ -14,6 +14,7 @@
 
 # Exclude standalone HTML files from language statistics
 *.html linguist-detectable=false
+*.cshtml linguist-detectable=false
 
 # Exclude generated build output
 **/bin/** linguist-generated=true
