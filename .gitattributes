@@ -12,8 +12,15 @@
 ###############################################################################
 #*.cs     diff=csharp
 
+# Exclude standalone HTML files from language statistics
 *.html linguist-detectable=false
-*.cs linguist-language=C#
+
+# Exclude generated build output
+**/bin/** linguist-generated=true
+**/obj/** linguist-generated=true
+
+# Exclude published output if committed
+**/publish/** linguist-generated=true
 
 ###############################################################################
 # Set the merge driver for project and solution files
