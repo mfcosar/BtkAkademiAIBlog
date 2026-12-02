@@ -16,6 +16,10 @@
 # Mono auto generated files
 mono_crash.*
 
+# Or exclude all HTML files from language stats if they are just templates/assets
+*.html linguist-detectable=false
+*.htm linguist-detectable=false
+
 # Build results
 [Dd]ebug/
 [Dd]ebugPublic/
