@@ -69,9 +69,12 @@
 # C# source files
 *.cs linguist-language=C#
 
-# Exclude HTML and Razor views from language statistics
+# Exclude HTML  from language statistics
 *.html linguist-detectable=false
-*.cshtml linguist-detectable=false
+*.htm linguist-detectable=false
+*.css linguist-detectable=false
+*.js linguist-detectable=false
+*.json linguist-detectable=false
 
 # Exclude generated build directories
 **/bin/** linguist-generated=true
