@@ -13,7 +13,7 @@
 #*.cs     diff=csharp
 
 # Exclude entire wwwroot folder from GitHub language statistics
-wwwroot/** linguist-vendored
+BtkAkademiAIBlog.WebUI/wwwroot/** linguist-vendored
 
 
 ###############################################################################
