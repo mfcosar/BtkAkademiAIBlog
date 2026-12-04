@@ -14,7 +14,7 @@
 
 # Exclude entire wwwroot folder from GitHub language statistics
 BtkAkademiAIBlog.WebUI/wwwroot/** linguist-vendored
-
+*.html linguist-vendored
 
 ###############################################################################
 # Set the merge driver for project and solution files
