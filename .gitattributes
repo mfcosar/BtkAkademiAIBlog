@@ -97,7 +97,7 @@ BtkAkademiAIBlog.WebUI/wwwroot/** linguist-vendored
 *.min.css linguist-vendored=true
 
 # Exclude third-party libraries
-wwwroot/lib/** linguist-vendored=true
+BtkAkademiAIBlog.WebUI/wwwroot/lib/** linguist-vendored=true
 
 # Normalize line endings
 *.cs text eol=crlf
