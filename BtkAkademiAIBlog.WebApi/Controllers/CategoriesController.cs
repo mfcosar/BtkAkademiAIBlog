@@ -1,4 +1,6 @@
-﻿using BtkAkademiAIBlog.WebApi.Context;
+﻿using AutoMapper;
+using BtkAkademiAIBlog.WebApi.Context;
+using BtkAkademiAIBlog.WebApi.Dtos.CategoryDtos;
 using BtkAkademiAIBlog.WebApi.Entities;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
@@ -10,9 +12,12 @@ namespace BtkAkademiAIBlog.WebApi.Controllers
     public class CategoriesController : ControllerBase
     {
         private readonly BlogAIContext _context;
-        public CategoriesController(BlogAIContext context)
+        private readonly IMapper _mapper;
+
+        public CategoriesController(BlogAIContext context, IMapper mapper)
         {
             _context = context;
+             _mapper = mapper;
         }
 
         [HttpGet]
@@ -24,8 +29,9 @@ namespace BtkAkademiAIBlog.WebApi.Controllers
         }
 
         [HttpPost]
-        public IActionResult FormCategory(Category category)
+        public IActionResult FormCategory(FormCategoryDto formCategoryDto)
         {
+            var category = _mapper.Map<Category>(formCategoryDto);
             _context.Categories.Add(category);
             _context.SaveChanges();
             return Ok("Category eklendi inşallah");
@@ -47,11 +53,12 @@ namespace BtkAkademiAIBlog.WebApi.Controllers
         }
 
         [HttpPut]
-        public IActionResult UpdateCategory(Category category)
+        public IActionResult UpdateCategory(UpdateCategoryDto updateCategoryDto)
         {
+            var category = _mapper.Map<Category>(updateCategoryDto);
             _context.Categories.Update(category);
             _context.SaveChanges();
-            return Ok("Category güncllendi");
+            return Ok("Category güncellendi");
         }
     }
 }

@@ -1,5 +1,6 @@
 ﻿using AutoMapper;
 using BtkAkademiAIBlog.WebApi.Dtos.ArticleDtos;
+using BtkAkademiAIBlog.WebApi.Dtos.CategoryDtos;
 using BtkAkademiAIBlog.WebApi.Entities;
 
 namespace BtkAkademiAIBlog.WebApi.Mapping
@@ -29,10 +30,8 @@ namespace BtkAkademiAIBlog.WebApi.Mapping
             .ForMember(dest => dest.Surname, opt => opt.MapFrom(src => src.AppUser.Surname))
             .ForMember(dest => dest.ImageUrl, opt => opt.MapFrom(src => src.AppUser.ImageUrl));
 
-            /*CreateMap<Article, LastArticlesByCategoryDto>()
-                .ForMember(dest => dest.CategoryName, opt => opt.MapFrom(src => src.Category.CategoryName))
-                .ForMember(dest => dest.SliderCategoryImageUrl, opt => opt.MapFrom(src => src.SliderCategoryImageUrl)); // CoverImageURL ??
-            */
+            CreateMap<Category, FormCategoryDto>().ReverseMap();
+            CreateMap<Category, UpdateCategoryDto>().ReverseMap();
 
             CreateMap<Article, FormArticleDto>().ReverseMap();
             CreateMap<Article, UpdateArticleDto>().ReverseMap();
