@@ -31,9 +31,15 @@
                 <label>Makale Başlığı</label><input type="text" asp-for="Title" class="form-control" /><br />
                 <label>Kapak Resmi Thumbnail URL</label><input type="text" asp-for="CoverImageURL" class="form-control" /><br />
                 <label>Makale Detayı Ana Resim URL</label><input type="text" asp-for="MainImageURL" class="form-control" /><br />
-                <label>Kategori</label><input type="text" asp-for="Title" class="form-control" /><br />
+
+                <label>Kategori</label>
+                <select asp-for="CategoryId" class="form-control" asp-items="(IEnumerable<SelectListItem>)ViewBag.CategoryValues">
+                    <option value="">--Kategori Seçiniz--</option>
+                </select>
+
+
                 <label>Öne Çıkan(Feature) Slider Görsel URL</label><input type="text" asp-for="FeatureSliderImageUrl" class="form-control" /><br />
-                <label>MÖne Çıkan(Feature) Görsel URL</label><input type="text" asp-for="FeatureImageUrl" class="form-control" /><br />
+                <label>Öne Çıkan(Feature) Görsel URL</label><input type="text" asp-for="FeatureImageUrl" class="form-control" /><br />
                 <label>Yazar Bilgisi</label><input type="text" asp-for="Title" class="form-control" /><br />
                 <label>Makale İçeriği</label><textarea asp-for="Content" class="form-control"></textarea><br />
 
