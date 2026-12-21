@@ -1,6 +1,7 @@
 ﻿using AutoMapper;
 using BtkAkademiAIBlog.WebApi.Dtos.ArticleDtos;
 using BtkAkademiAIBlog.WebApi.Dtos.CategoryDtos;
+using BtkAkademiAIBlog.WebApi.Dtos.CommentDtos;
 using BtkAkademiAIBlog.WebApi.Entities;
 
 namespace BtkAkademiAIBlog.WebApi.Mapping
@@ -36,6 +37,12 @@ namespace BtkAkademiAIBlog.WebApi.Mapping
             CreateMap<Article, FormArticleDto>().ReverseMap();
             CreateMap<Article, UpdateArticleDto>().ReverseMap();
             CreateMap<Article, GetArticleByIdDto>().ReverseMap();
+
+
+            CreateMap<Comment, ResultCommentDto>().ReverseMap();
+            CreateMap<Comment, FormCommentDto>().ReverseMap();
+            CreateMap<Comment, UpdateCommentDto>().ReverseMap();
+            CreateMap<Comment, GetCommentByIdDto>().ReverseMap();
         }
     }
 }
